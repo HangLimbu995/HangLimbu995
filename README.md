@@ -1,66 +1,76 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=190&section=header&text=Hang%20Limbu&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20for%20the%20web&descSize=16&descAlignY=60&animation=fadeIn" alt="Hang Limbu profile banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B1020,45:14213D,100:2563EB&text=HANG%20LIMBU&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20FOR%20THE%20WEB&descSize=13&descAlignY=60&animation=fadeIn" alt="Hang Limbu profile banner" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Turning+ideas+into+web+experiences;JavaScript+%7C+TypeScript+%7C+Next.js;Exploring+AI%2C+agents+%26+automation" alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=I+build+modern+web+experiences.;From+frontend+to+backend+and+beyond.;JavaScript+%7C+TypeScript+%7C+Next.js;Curious+about+AI+and+automation." alt="Animated introduction" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/HangLimbu995?tab=followers">
-<img src="https://img.shields.io/github/followers/HangLimbu995?label=Followers&style=flat&color=238636" alt="GitHub followers" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=HangLimbu995&style=flat&color=1f6feb&label=Profile+views" alt="Profile views" />
+<a href="https://github.com/HangLimbu995?tab=followers"><img src="https://img.shields.io/github/followers/HangLimbu995?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB" alt="GitHub followers" /></a>
+<a href="https://github.com/HangLimbu995?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-172554?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=HangLimbu995&style=for-the-badge&color=172554&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-I'm a **full-stack developer** who enjoys turning ideas into useful, well-built digital products. I work across frontend, backend, databases, and deployment, with a growing interest in AI-powered applications.
+I'm a full-stack developer who enjoys turning ideas into useful, well-crafted web experiences. I like working across the stack — shaping interfaces, building APIs, connecting data, and making applications reliable.
 
-- 💻 Building modern web apps with **React, Next.js, TypeScript, and Node.js**.
-- 🧩 Interested in clean architecture, thoughtful UI, and practical problem-solving.
-- 🤖 Exploring **AI integrations, agents, and workflow automation**.
-- ⚙️ Enjoy working with APIs, databases, containers, and developer tooling.
-- 🌱 Always learning and building something new.
+- Building with **JavaScript, TypeScript, React, and Next.js**
+- Developing backend services with **Node.js, Express, and databases**
+- Interested in **AI-powered applications, agents, and workflow automation**
+- Exploring deployment, containers, and tools that make development smoother
+- Always learning by experimenting and building
 
-## 🛠️ Technologies & Tools
+## Tech I Work With
 
 <div align="center">
 
-**Frontend**
+**FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&perline=7" alt="Frontend technologies" />
 
-**Backend & Databases**
+<br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend and database technologies" />
+**BACKEND & DATA**
 
-**Tools & Infrastructure**
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&perline=4" alt="Backend and database technologies" />
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,postman,linux,vercel" alt="Development tools and infrastructure" />
+<br/>
+
+**TOOLS & WORKFLOW**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,postman,linux,vercel&perline=7" alt="Development tools and infrastructure" />
 
 </div>
 
 <p align="center">
-<sub>Also exploring TanStack, Clerk, n8n, AI APIs, and automation workflows.</sub>
+  <sub>Also exploring TanStack, Clerk, n8n, AI APIs, and automation workflows.</sub>
 </p>
 
-## 📊 GitHub Overview
+---
+
+## GitHub at a Glance
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HangLimbu995&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub statistics" />
+<a href="https://github.com/HangLimbu995?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
+</a>
+<a href="https://github.com/HangLimbu995?tab=stars">
+  <img src="https://img.shields.io/badge/View-My%20Stars-334155?style=for-the-badge&logo=github&logoColor=white" alt="View my starred repositories" />
+</a>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HangLimbu995&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used programming languages" />
+<br/><br/>
 
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=HangLimbu995&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+<a href="https://github.com/HangLimbu995">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HangLimbu995&theme=github_dark" width="100%" alt="GitHub contribution summary" />
+</a>
 
 </div>
 
@@ -68,14 +78,16 @@ I'm a **full-stack developer** who enjoys turning ideas into useful, well-built 
 
 <div align="center">
 
-### Thanks for stopping by!
+### Thanks for visiting 👋
 
-**Keep learning. Keep building. Keep creating.**
+**Build with curiosity. Improve with every commit.**
 
 <a href="https://github.com/HangLimbu995">
-<img src="https://img.shields.io/badge/Connect_on-GitHub-161b22?style=for-the-badge&logo=github" alt="Connect on GitHub" />
+  <img src="https://img.shields.io/badge/LET'S%20CONNECT-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Connect on GitHub" />
 </a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=100&section=footer" alt="Footer banner" />
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2563EB,55:14213D,100:0B1020" alt="Profile footer" />
 
 </div>
